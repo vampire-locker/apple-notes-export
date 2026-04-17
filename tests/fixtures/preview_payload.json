@@ -1,0 +1,15 @@
+{
+  "accounts": [
+    {
+      "name": "iCloud",
+      "folders": [
+        {
+          "path": ["Projects"],
+          "note_count": 2,
+          "locked_note_count": 1,
+          "attachment_count": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "notes": [
+    {
+      "id": "note-1",
+      "account": "iCloud",
+      "folder_path": ["Projects"],
+      "title": "Launch Plan",
+      "body_html": "<div><b>Bold</b></div>",
+      "plaintext": "Bold",
+      "locked": false,
+      "attachments": [
+        {
+          "id": "att-1",
+          "filename": "image-1.png",
+          "source_path": "/tmp/notes-export-staging/image-1.png",
+          "content_id": "cid:image-1",
+          "url": "",
+          "is_image": true
+        }
+      ]
+    }
+  ]
+}
